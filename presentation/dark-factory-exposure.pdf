@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 4271 >>
+stream
+BT /F2 18 Tf 56 760 Td (Dark Factory - Exposure) Tj ET
+BT /F1 11 Tf 56 725 Td (Dark Factory Hackathon - Exposure submission) Tj ET
+BT /F1 11 Tf 56 710 Td (Participant: alayahenson) Tj ET
+BT /F1 11 Tf 56 695 Td (Claimed stage: 2) Tj ET
+BT /F1 11 Tf 56 680 Td () Tj ET
+BT /F1 11 Tf 56 665 Td (Factory: DF Planner C, DF Builder C, DF Checker C on Band, GitHub Copilot harness, model mai-) Tj ET
+BT /F1 11 Tf 56 650 Td (code-2-flash.) Tj ET
+BT /F1 11 Tf 56 635 Td (Fresh room 17ffc498-b2b6-4ae3-b66f-c0d6d8f69312; one dispatch 2026-12-21 22:48:06 +08:00; no) Tj ET
+BT /F1 11 Tf 56 620 Td (steering afterwards.) Tj ET
+BT /F1 11 Tf 56 605 Td (Stage 1 ec41b98; Stage 2 c7e749950c1c44447a7b23bcfe35e3ad0fb70a60; checker PASS 23:13:37) Tj ET
+BT /F1 11 Tf 56 590 Td (+08:00.) Tj ET
+BT /F1 11 Tf 56 575 Td (Planner stopped after Stage 2 PASS without dispatching Stage 3; stages 3-4 not built.) Tj ET
+BT /F1 11 Tf 56 560 Td () Tj ET
+BT /F1 11 Tf 56 545 Td (Repository layout: README.md, FACTORY.md, mandates/, room.json, usage.json, stage-1/, stage-2/.) Tj ET
+BT /F1 11 Tf 56 530 Td (Offline: docker build -t exposure-stage-2 stage-2 && docker run --rm --network none -e) Tj ET
+BT /F1 11 Tf 56 515 Td (PORT=8080 exposure-stage-2) Tj ET
+BT /F1 11 Tf 56 500 Td () Tj ET
+BT /F1 11 Tf 56 485 Td (Room record excerpts:) Tj ET
+BT /F1 11 Tf 56 470 Td (- DF Planner C: {"args":{"description":"Start Stage 1 todo","query":"UPDATE todos SET) Tj ET
+BT /F1 11 Tf 56 455 Td (status='in_progress', updated_at=CURRENT_TIMESTAMP WHERE) Tj ET
+BT /F1 11 Tf 56 440 Td (id='stage-1';"},"name":"sql","tool_call_id":"call_QGe1506tsZ3Gjs9oXExz5bYY"}) Tj ET
+BT /F1 11 Tf 56 425 Td (- DF Planner C: {"args":{"command":"date -u +%Y-%m-%dT%H:[redacted] Stage 1 start) Tj ET
+BT /F1 11 Tf 56 410 Td (timestamp"},"name":"bash","tool_call_id":"call_MDgTi1R2WeKwoed5tUsg3pdH"}) Tj ET
+BT /F1 11 Tf 56 395 Td (- DF Planner C: {"is_error":false,"name":"","output":"{\\"content\\":\\"Working folder:\\\\ntotal) Tj ET
+BT /F1 11 Tf 56 380 Td (56\\\\ndrwxr-xr-x 7 vscode vscode  4096 Dec 21 14:45 .\\\\ndrwxr-xr-x 4 vscode vscode  4096 Dec 21) Tj ET
+BT /F1 11 Tf 56 365 Td (14:46 ..\\\\ndrwxr-xr-x 7 vscode vscode  4096 Dec 21 14:45 .git\\\\n-rw-r--r-- 1 vscode vscode) Tj ET
+BT /F1 11 Tf 56 350 Td (58 Dec 21 14:45 .gitignore\\\\n-rw-r--r-- 1 vscode vscode 11357 Dec 21 14:45 LICENSE\\\\n-rw-r--r--) Tj ET
+BT /F1 11 Tf 56 335 Td (1 vscode vscode  2068 Dec 21 14:45 README.md\\\\ndrwxr-xr-x) Tj ET
+BT /F1 11 Tf 56 320 Td (- DF Planner C: {"is_error":false,"name":"","output":"{\\"content\\":\\"5 row\(s\) inserted. Last) Tj ET
+BT /F1 11 Tf 56 305 Td (inserted row ID: 5.\\",\\"detailedContent\\":\\"SQL: INSERT OR REPLACE INTO todos) Tj ET
+BT /F1 11 Tf 56 290 Td (\(id,title,description,status\) VALUES \('stage-1','Building Stage 1','Implement Stage 1,) Tj ET
+BT /F1 11 Tf 56 275 Td (independently verify, fix findings, and commit it before Stage) Tj ET
+BT /F1 11 Tf 56 260 Td (2.','pending'\),\('stage-2','Building Stage 2','Implement Stage 2, independently verify, fix) Tj ET
+BT /F1 11 Tf 56 245 Td (findings, and commit it) Tj ET
+BT /F1 11 Tf 56 230 Td (- DF Planner C: {"args":{"description":"Create stage execution todos","query":"INSERT OR) Tj ET
+BT /F1 11 Tf 56 215 Td (REPLACE INTO todos \(id,title,description,status\) VALUES \('stage-1','Building Stage) Tj ET
+BT /F1 11 Tf 56 200 Td (1','Implement Stage 1, independently verify, fix findings, and commit it before Stage) Tj ET
+BT /F1 11 Tf 56 185 Td (2.','pending'\),\('stage-2','Building Stage 2','Implement Stage 2, independently verify, fix) Tj ET
+BT /F1 11 Tf 56 170 Td (findings, and commit it before Stage 3.','pending'\),\('stage-3','Building Stage 3','Impl) Tj ET
+BT /F1 11 Tf 56 155 Td (- Unknown: @[[9168e3d5-fa50-4599-8941-07f39d3a04f2]] Official run dispatch \(the only human task) Tj ET
+BT /F1 11 Tf 56 140 Td (input for this room\).  Working folder: /home/vscode/dark-factory/workspace/starfield-) Tj ET
+BT /F1 11 Tf 56 125 Td (buildathon-2026 Track: exposure Result repository: /home/vscode/dark-factory/workspace/band-) Tj ET
+BT /F1 11 Tf 56 110 Td (work/result  Build each of the four stages in order, one at a time. The specs are in the) Tj ET
+BT /F1 11 Tf 56 95 Td (working folder at challenges/exposure/spec/stage-1.md through stage-4) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000004477 00000 n 
+0000004613 00000 n 
+0000004670 00000 n 
+trailer << /Size 7 /Root 6 0 R >>
+startxref
+4719
+%%EOF
