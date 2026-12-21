@@ -1,0 +1,19 @@
+name: offline-check
+on: [push, workflow_dispatch]
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        stage: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build stage image
+        run: docker build -t exposure-stage-${{ matrix.stage }} stage-${{ matrix.stage }}
+      - name: Run with no network and probe health
+        run: |
+          docker run -d --name svc --network none -e PORT=8080 exposure-stage-${{ matrix.stage }}
+          sleep 3
+          docker logs svc
+          docker exec svc wget -qO- http://127.0.0.1:8080/healthz || true
+          docker inspect -f "{{.State.Running}}" svc | grep -x true

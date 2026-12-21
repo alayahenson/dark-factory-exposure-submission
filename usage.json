@@ -1,0 +1,30 @@
+{
+  "track": "exposure",
+  "claimed_stage": 2,
+  "room_id": "17ffc498-b2b6-4ae3-b66f-c0d6d8f69312",
+  "dispatch_at": "2026-12-21T22:48:06+08:00",
+  "stage1_commit": "ec41b98",
+  "stage2_commit": "c7e749950c1c44447a7b23bcfe35e3ad0fb70a60",
+  "git_log": [
+    "ec41b983b5c380fc424675df50e0b9a126cfd4e4 2026-12-21T14:58:52Z Implement Exposure Stage 1 API",
+    "c7e749950c1c44447a7b23bcfe35e3ad0fb70a60 2026-12-21T15:11:50Z Implement Exposure Stage 2 ecosystems and dashboard"
+  ],
+  "token_usage": "not recorded by band usage (no sessions recorded); Copilot premium requests not exposed in CLI",
+  "seats": [
+    {
+      "handle": "alayahenson/df-planner-c",
+      "harness": "GitHub Copilot",
+      "model": "mai-code-2-flash"
+    },
+    {
+      "handle": "alayahenson/df-builder-c",
+      "harness": "GitHub Copilot",
+      "model": "mai-code-2-flash"
+    },
+    {
+      "handle": "alayahenson/df-checker-c",
+      "harness": "GitHub Copilot",
+      "model": "mai-code-2-flash"
+    }
+  ]
+}
